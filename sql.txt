@@ -1,0 +1,50 @@
+IF NOT EXISTS (SELECT * FROM sys.databases WHERE name = 'attendance_db')
+BEGIN
+    CREATE DATABASE attendance_db;
+END
+GO
+
+USE attendance_db;
+GO
+
+IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='users' AND xtype='U')
+BEGIN
+    CREATE TABLE users (
+        id INT IDENTITY(1,1) PRIMARY KEY,
+        name NVARCHAR(255) UNIQUE NOT NULL,
+	site_ip NVARCHAR(50) NOT NULL,
+        embedding VARBINARY(MAX),
+        enrollment_count INT DEFAULT 3
+    );
+END
+GO
+
+IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='logs' AND xtype='U')
+BEGIN
+    CREATE TABLE logs (
+        id INT IDENTITY(1,1) PRIMARY KEY,
+        user_name NVARCHAR(255),
+        site_ip NVARCHAR(50),
+        log_date DATE,
+        check_in DATETIME,
+        check_out DATETIME,
+        CONSTRAINT UQ_User_Date UNIQUE(user_name, log_date)
+    );
+END
+GO
+
+PRINT '✅ MSSQL Database and Tables created successfully!';
+
+
+USE attendance_db;
+GO
+
+IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='admins' AND xtype='U')
+BEGIN
+    CREATE TABLE admins (
+        id INT IDENTITY(1,1) PRIMARY KEY,
+        site_ip NVARCHAR(50) UNIQUE NOT NULL,
+        password NVARCHAR(255) NOT NULL
+    );
+END
+GO

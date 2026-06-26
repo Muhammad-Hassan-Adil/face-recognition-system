@@ -1,0 +1,71 @@
+onnxruntime\capi\onnxruntime_inference_collection.py:147: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+INFO:     Started server process [28256]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+  File "uvicorn\middleware\proxy_headers.py", line 62, in __call__
+  File "fastapi\applications.py", line 1162, in __call__
+  File "starlette\applications.py", line 90, in __call__
+  File "starlette\middleware\errors.py", line 186, in __call__
+  File "starlette\middleware\errors.py", line 164, in __call__
+  File "starlette\middleware\cors.py", line 96, in __call__
+  File "starlette\middleware\cors.py", line 154, in simple_response
+  File "starlette\middleware\exceptions.py", line 63, in __call__
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+  File "starlette\routing.py", line 660, in __call__
+  File "starlette\routing.py", line 680, in app
+  File "fastapi\routing.py", line 1220, in handle
+  File "starlette\routing.py", line 276, in handle
+  File "fastapi\routing.py", line 143, in app
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\routing.py", line 129, in app
+  File "fastapi\routing.py", line 683, in app
+  File "fastapi\routing.py", line 337, in run_endpoint_function
+  File "server.py", line 40, in register_user
+  File "utils.py", line 41, in process_registration
+  File "utils.py", line 33, in extract_embedding
+  File "insightface\app\face_analysis.py", line 94, in get
+  File "insightface\model_zoo\landmark.py", line 107, in get
+  File "insightface\utils\transform.py", line 67, in estimate_affine_matrix_3d23d
+AttributeError: 'NoneType' object has no attribute 'shape'
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+  File "uvicorn\middleware\proxy_headers.py", line 62, in __call__
+  File "fastapi\applications.py", line 1162, in __call__
+  File "starlette\applications.py", line 90, in __call__
+  File "starlette\middleware\errors.py", line 186, in __call__
+  File "starlette\middleware\errors.py", line 164, in __call__
+  File "starlette\middleware\cors.py", line 96, in __call__
+  File "starlette\middleware\cors.py", line 154, in simple_response
+  File "starlette\middleware\exceptions.py", line 63, in __call__
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+  File "starlette\routing.py", line 660, in __call__
+  File "starlette\routing.py", line 680, in app
+  File "fastapi\routing.py", line 1220, in handle
+  File "starlette\routing.py", line 276, in handle
+  File "fastapi\routing.py", line 143, in app
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\routing.py", line 129, in app
+  File "fastapi\routing.py", line 683, in app
+  File "fastapi\routing.py", line 337, in run_endpoint_function
+  File "server.py", line 40, in register_user
+  File "utils.py", line 41, in process_registration
+  File "utils.py", line 33, in extract_embedding
+  File "insightface\app\face_analysis.py", line 94, in get
+  File "insightface\model_zoo\landmark.py", line 107, in get
+  File "insightface\utils\transform.py", line 67, in estimate_affine_matrix_3d23d
+AttributeError: 'NoneType' object has no attribute 'shape'
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28256]

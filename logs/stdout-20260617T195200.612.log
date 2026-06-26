@@ -1,0 +1,46 @@
+Loading InsightFace model...
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\1k3d68.onnx landmark_3d_68 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\2d106det.onnx landmark_2d_106 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\det_10g.onnx detection [1, 3, '?', '?'] 127.5 128.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\genderage.onnx genderage ['None', 3, 96, 96] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\w600k_r50.onnx recognition ['None', 3, 112, 112] 127.5 127.5
+set det-size: (640, 640)
+Model loaded successfully.
+INFO:     39.37.165.88:57914 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:55281 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:64355 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:64355 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:58643 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:54852 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:49672 - "POST /register HTTP/1.1" 200 OK
+AI actively learned and improved profile for Amna Saleem. (Photos: 4/20)
+CHECK-IN: Amna Saleem at 12:49 AM
+INFO:     39.37.165.88:63360 - "POST /verify_attendance HTTP/1.1" 200 OK
+INFO:     39.37.165.88:60361 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:49823 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59890 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:49823 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59077 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59077 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:58839 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:58602 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:58602 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52082 - "POST /login HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52082 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     154.81.237.143:52083 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59933 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59108 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:59933 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:65061 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:65061 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:55530 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK

@@ -1,0 +1,48 @@
+Loading InsightFace model...
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\1k3d68.onnx landmark_3d_68 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\2d106det.onnx landmark_2d_106 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\det_10g.onnx detection [1, 3, '?', '?'] 127.5 128.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\genderage.onnx genderage ['None', 3, 96, 96] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\w600k_r50.onnx recognition ['None', 3, 112, 112] 127.5 127.5
+set det-size: (640, 640)
+Model loaded successfully.
+INFO:     119.73.110.202:64190 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "OPTIONS /my_ip HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "OPTIONS /users?site_ip=119.73.110.202 HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "OPTIONS /logs?site_ip=119.73.110.202 HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "GET /logs?site_ip=119.73.110.202 HTTP/1.1" 200 OK
+INFO:     119.73.110.202:0 - "GET /users?site_ip=119.73.110.202 HTTP/1.1" 200 OK
+INFO:     2400:adc5:10d:ba00:dcb4:dea9:952e:5585:0 - "OPTIONS /my_ip HTTP/1.1" 200 OK
+INFO:     2400:adc5:10d:ba00:dcb4:dea9:952e:5585:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     2400:adc5:10d:ba00:dcb4:dea9:952e:5585:0 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     2400:adc5:10d:ba00:dcb4:dea9:952e:5585:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     118.109.95.156:59365 - "GET / HTTP/1.0" 404 Not Found
+INFO:     185.226.197.69:46556 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.226.197.68:36678 - "GET /admin/ HTTP/1.1" 404 Not Found
+INFO:     185.226.197.69:49480 - "GET /Web/Auth HTTP/1.1" 404 Not Found
+INFO:     185.226.197.70:42910 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.226.197.67:53272 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     185.226.197.68:40478 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.226.197.70:41820 - "GET /console HTTP/1.1" 404 Not Found
+INFO:     185.226.197.69:53440 - "GET /owncloud/status.php HTTP/1.1" 404 Not Found
+INFO:     185.226.197.68:56986 - "GET /status.php HTTP/1.1" 404 Not Found
+INFO:     185.226.197.70:54090 - "GET / HTTP/1.1" 404 Not Found
+INFO:     74.82.47.3:56198 - "GET / HTTP/1.1" 404 Not Found
+INFO:     74.82.47.55:2261 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     74.82.47.15:24597 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     74.82.47.43:63585 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     167.99.82.214:60892 - "GET / HTTP/1.1" 404 Not Found
+INFO:     167.99.82.214:60906 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     146.190.129.168:41218 - "GET / HTTP/1.1" 404 Not Found
+INFO:     146.190.129.168:50436 - "GET /favicon.ico HTTP/1.1" 404 Not Found

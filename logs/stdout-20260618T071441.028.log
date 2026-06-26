@@ -1,0 +1,57 @@
+Loading InsightFace model...
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\1k3d68.onnx landmark_3d_68 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\2d106det.onnx landmark_2d_106 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\det_10g.onnx detection [1, 3, '?', '?'] 127.5 128.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\genderage.onnx genderage ['None', 3, 96, 96] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: C:\Windows\system32\config\systemprofile/.insightface\models\buffalo_l\w600k_r50.onnx recognition ['None', 3, 112, 112] 127.5 127.5
+set det-size: (640, 640)
+Model loaded successfully.
+INFO:     39.37.165.88:0 - "OPTIONS /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /register HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "POST /register HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /verify_attendance HTTP/1.1" 200 OK
+AI actively learned and improved profile for Hassan Adil. (Photos: 4/20)
+CHECK-IN: Hassan Adil at 12:11 PM
+INFO:     39.37.165.88:0 - "POST /verify_attendance HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /logs?site_ip=39.37.165.88&user_name=Hassan HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88&user_name=Hassan HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /logs?site_ip=39.37.165.88&user_name=Hassan%20Adil HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88&user_name=Hassan%20Adil HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "POST /login HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /logs?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /users?site_ip=39.37.165.88 HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "OPTIONS /verify_attendance HTTP/1.1" 200 OK
+IGNORED: Hassan Adil scanned again too soon.
+INFO:     39.37.165.88:0 - "POST /verify_attendance HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
+AI actively learned and improved profile for Hassan Adil. (Photos: 5/20)
+IGNORED: Hassan Adil scanned again too soon.
+INFO:     39.37.165.88:0 - "POST /verify_attendance HTTP/1.1" 200 OK
+INFO:     39.37.165.88:0 - "GET /my_ip HTTP/1.1" 200 OK
